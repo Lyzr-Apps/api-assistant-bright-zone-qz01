@@ -1,0 +1,17 @@
+{
+  "agent_name": "Documentation Generator Agent",
+  "agent_id": "699957b9938bc0103dbe0bd8",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": true,
+  "response_schema": {
+    "title": "string",
+    "overview": "string",
+    "authentication_guide": "string",
+    "endpoint_reference": "string",
+    "error_handling_guide": "string",
+    "code_examples": "string",
+    "best_practices": "string",
+    "full_markdown": "string"
+  }
+}

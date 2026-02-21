@@ -1,0 +1,76 @@
+{
+  "agent_name": "Integration Workflow Coordinator",
+  "agent_id": "699957d593fc697812ccaed4",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "workflow_status": "string",
+    "spec_parsing": {
+      "api_name": "string",
+      "base_url": "string",
+      "auth_type": "string",
+      "endpoints": [
+        {
+          "method": "string",
+          "path": "string",
+          "description": "string",
+          "headers": "string",
+          "parameters": "string",
+          "request_body": "string",
+          "response_schema": "string"
+        }
+      ],
+      "summary": "string"
+    },
+    "testing": {
+      "test_summary": "string",
+      "total_tests": "string",
+      "passed": "string",
+      "failed": "string",
+      "warnings": "string",
+      "test_results": [
+        {
+          "endpoint": "string",
+          "method": "string",
+          "test_name": "string",
+          "status": "string",
+          "expected_code": "string",
+          "details": "string",
+          "failure_reason": "string"
+        }
+      ],
+      "recommendations": "string"
+    },
+    "error_analysis": {
+      "error_summary": "string",
+      "total_issues": "string",
+      "critical_count": "string",
+      "warning_count": "string",
+      "info_count": "string",
+      "errors": [
+        {
+          "category": "string",
+          "severity": "string",
+          "title": "string",
+          "description": "string",
+          "root_cause": "string",
+          "resolution_steps": "string",
+          "related_endpoint": "string",
+          "http_status": "string"
+        }
+      ],
+      "overall_health": "string"
+    },
+    "documentation": {
+      "title": "string",
+      "overview": "string",
+      "authentication_guide": "string",
+      "endpoint_reference": "string",
+      "error_handling_guide": "string",
+      "code_examples": "string",
+      "best_practices": "string",
+      "full_markdown": "string"
+    }
+  }
+}

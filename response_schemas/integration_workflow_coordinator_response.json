@@ -1,0 +1,146 @@
+{
+  "agent_name": "Integration Workflow Coordinator",
+  "agent_id": "699957d593fc697812ccaed4",
+  "description": "Coordinates the full integration workflow \u2014 routes developer input to spec parsing, endpoint testing, error analysis, and documentation sub-agents, then aggregates all results into a unified response",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "workflow_status": "string",
+    "spec_parsing": {
+      "api_name": "string",
+      "base_url": "string",
+      "auth_type": "string",
+      "endpoints": [
+        {
+          "method": "string",
+          "path": "string",
+          "description": "string",
+          "headers": "string",
+          "parameters": "string",
+          "request_body": "string",
+          "response_schema": "string"
+        }
+      ],
+      "summary": "string"
+    },
+    "testing": {
+      "test_summary": "string",
+      "total_tests": "string",
+      "passed": "string",
+      "failed": "string",
+      "warnings": "string",
+      "test_results": [
+        {
+          "endpoint": "string",
+          "method": "string",
+          "test_name": "string",
+          "status": "string",
+          "expected_code": "string",
+          "details": "string",
+          "failure_reason": "string"
+        }
+      ],
+      "recommendations": "string"
+    },
+    "error_analysis": {
+      "error_summary": "string",
+      "total_issues": "string",
+      "critical_count": "string",
+      "warning_count": "string",
+      "info_count": "string",
+      "errors": [
+        {
+          "category": "string",
+          "severity": "string",
+          "title": "string",
+          "description": "string",
+          "root_cause": "string",
+          "resolution_steps": "string",
+          "related_endpoint": "string",
+          "http_status": "string"
+        }
+      ],
+      "overall_health": "string"
+    },
+    "documentation": {
+      "title": "string",
+      "overview": "string",
+      "authentication_guide": "string",
+      "endpoint_reference": "string",
+      "error_handling_guide": "string",
+      "code_examples": "string",
+      "best_practices": "string",
+      "full_markdown": "string"
+    }
+  },
+  "example_response": {
+    "workflow_status": "sample string",
+    "spec_parsing": {
+      "api_name": "sample string",
+      "base_url": "sample string",
+      "auth_type": "sample string",
+      "endpoints": [
+        {
+          "method": "sample string",
+          "path": "sample string",
+          "description": "sample string",
+          "headers": "sample string",
+          "parameters": "sample string",
+          "request_body": "sample string",
+          "response_schema": "sample string"
+        }
+      ],
+      "summary": "sample string"
+    },
+    "testing": {
+      "test_summary": "sample string",
+      "total_tests": "sample string",
+      "passed": "sample string",
+      "failed": "sample string",
+      "warnings": "sample string",
+      "test_results": [
+        {
+          "endpoint": "sample string",
+          "method": "sample string",
+          "test_name": "sample string",
+          "status": "sample string",
+          "expected_code": "sample string",
+          "details": "sample string",
+          "failure_reason": "sample string"
+        }
+      ],
+      "recommendations": "sample string"
+    },
+    "error_analysis": {
+      "error_summary": "sample string",
+      "total_issues": "sample string",
+      "critical_count": "sample string",
+      "warning_count": "sample string",
+      "info_count": "sample string",
+      "errors": [
+        {
+          "category": "sample string",
+          "severity": "sample string",
+          "title": "sample string",
+          "description": "sample string",
+          "root_cause": "sample string",
+          "resolution_steps": "sample string",
+          "related_endpoint": "sample string",
+          "http_status": "sample string"
+        }
+      ],
+      "overall_health": "sample string"
+    },
+    "documentation": {
+      "title": "sample string",
+      "overview": "sample string",
+      "authentication_guide": "sample string",
+      "endpoint_reference": "sample string",
+      "error_handling_guide": "sample string",
+      "code_examples": "sample string",
+      "best_practices": "sample string",
+      "full_markdown": "sample string"
+    }
+  }
+}

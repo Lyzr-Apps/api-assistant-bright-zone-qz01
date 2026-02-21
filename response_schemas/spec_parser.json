@@ -1,0 +1,24 @@
+{
+  "agent_name": "Spec Parser Agent",
+  "agent_id": "699957b8a3f97c34732baf8f",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "api_name": "string",
+    "base_url": "string",
+    "auth_type": "string",
+    "endpoints": [
+      {
+        "method": "string",
+        "path": "string",
+        "description": "string",
+        "headers": "string",
+        "parameters": "string",
+        "request_body": "string",
+        "response_schema": "string"
+      }
+    ],
+    "summary": "string"
+  }
+}

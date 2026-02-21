@@ -1,0 +1,24 @@
+{
+  "agents": {
+    "spec_parser": {
+      "agent_id": "699957b8a3f97c34732baf8f",
+      "name": "Spec Parser Agent"
+    },
+    "endpoint_tester": {
+      "agent_id": "699957b9f43190cdde8496b5",
+      "name": "Endpoint Tester Agent"
+    },
+    "error_analyzer": {
+      "agent_id": "699957b9fc4ac560ff186424",
+      "name": "Error Analyzer Agent"
+    },
+    "doc_generator": {
+      "agent_id": "699957b9938bc0103dbe0bd8",
+      "name": "Documentation Generator Agent"
+    },
+    "manager": {
+      "agent_id": "699957d593fc697812ccaed4",
+      "name": "Integration Workflow Coordinator"
+    }
+  }
+}

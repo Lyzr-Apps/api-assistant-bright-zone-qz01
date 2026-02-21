@@ -1,0 +1,27 @@
+{
+  "agent_name": "Error Analyzer Agent",
+  "agent_id": "699957b9fc4ac560ff186424",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "error_summary": "string",
+    "total_issues": "string",
+    "critical_count": "string",
+    "warning_count": "string",
+    "info_count": "string",
+    "errors": [
+      {
+        "category": "string",
+        "severity": "string",
+        "title": "string",
+        "description": "string",
+        "root_cause": "string",
+        "resolution_steps": "string",
+        "related_endpoint": "string",
+        "http_status": "string"
+      }
+    ],
+    "overall_health": "string"
+  }
+}

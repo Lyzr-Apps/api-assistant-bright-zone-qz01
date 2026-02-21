@@ -1,0 +1,26 @@
+{
+  "agent_name": "Endpoint Tester Agent",
+  "agent_id": "699957b9f43190cdde8496b5",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "test_summary": "string",
+    "total_tests": "string",
+    "passed": "string",
+    "failed": "string",
+    "warnings": "string",
+    "test_results": [
+      {
+        "endpoint": "string",
+        "method": "string",
+        "test_name": "string",
+        "status": "string",
+        "expected_code": "string",
+        "details": "string",
+        "failure_reason": "string"
+      }
+    ],
+    "recommendations": "string"
+  }
+}
